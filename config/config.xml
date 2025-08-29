@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Installer>
+  <Name>MyApp</Name>
+  <Version>1.0.0</Version>
+  <Title>MyApp Setup</Title>
+  <Publisher>IUST Students</Publisher>
+  <WizardStyle>Modern</WizardStyle>
+  <StyleSheet>styles.qss</StyleSheet>
+  <TargetDir>@HomeDir@/.pioneerui</TargetDir>
+</Installer>

@@ -1,0 +1,225 @@
+QWizard,
+QWizardPage {
+    font-family: "Segoe UI", sans-serif;
+}
+
+QWizard::title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+QWidget#PageHeader {
+    padding: 8px 12px;
+}
+
+QProgressBar {
+    border-radius: 4px;
+    text-align: center;
+    height: 16px;
+}
+
+QProgressBar::chunk {
+    width: 8px;
+}
+
+QTreeView {
+    padding: 4px;
+    color: #222222;
+}
+
+QTreeView::item:selected {
+    background-color: darkgray;
+}
+
+QTreeView::item {
+    color: #222222;
+}
+
+QCheckBox {
+    color: #222222;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+QLineEdit,
+QTextEdit,
+QPlainTextEdit {
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QComboBox {
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QTabBar::tab {
+    padding: 6px 12px;
+}
+
+QGroupBox {
+    border-radius: 4px;
+    margin-top: 10px;
+    padding: 6px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 3px;
+}
+
+QWizard QPushButton {
+    min-width: 80px;
+    background-color: #222222;
+    color: white;
+    border-radius: 4px;
+    padding: 6px 14px;
+}
+
+QWizard QPushButton:hover {
+    background-color: #2f2f2f;
+    color: white;
+}
+
+QWizard QPushButton:pressed {
+    background-color: #2b2a2a;
+    color: white;
+}
+
+QMessageBox QPushButton,
+QErrorMessage QPushButton,
+QDialog QPushButton {
+    color: white !important;
+    background-color: #222222 !important;
+}
+
+QScrollBar:vertical,
+QScrollBar:horizontal {
+    width: 12px;
+    height: 12px;
+    margin: 0px;
+}
+
+QScrollBar::handle {
+    border-radius: 6px;
+}
+
+QScrollBar::add-line,
+QScrollBar::sub-line {
+    background: none;
+    height: 0px;
+    width: 0px;
+}
+
+QCommandLinkButton {
+    background: transparent;
+    border: none;
+}
+
+QWizardPage QTextBrowser,
+QWizardPage QTextEdit,
+QWizardPage QPlainTextEdit {
+    border: none;
+}
+
+QProgressBar {
+    background-color: gray;
+    border: 1px solid #222222;
+    text-align: center;
+    color: white;
+    height: 18px;
+}
+
+QProgressBar::chunk {
+    background: #222222;
+    background-image: none;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+    color: white;
+    background-repeat: none;
+}
+
+QWizardPage QLineEdit {
+    background-color: lightgray !important;
+    border: 1px solid #888;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QWizardPage QComboBox {
+    background-color: lightgray !important;
+}
+
+QWizardPage QPlainTextEdit {
+    background-color: lightgray !important;
+    border: 1px solid #888;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QWizardPage QTextEdit {
+    background-color: lightgray !important;
+    border: 1px solid #888;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QWizard,
+QWizardPage,
+QFrame,
+QGroupBox,
+QTabWidget,
+QStackedWidget,
+QDialog,
+QMessageBox,
+QErrorMessage,
+QScrollArea {
+    background-color: #f5f5f0;
+}
+
+QWidget#PageHeader,
+QWidget#Banner,
+QFrame#BannerFrame,
+QFrame#TopFrame {
+    background-color: #f5f5f0 !important;
+}
+
+QPushButton,
+QWizard QPushButton,
+QMessageBox QPushButton {
+    background-color: unset !important;
+}
+
+QWidget#PageHeader,
+QWidget#Banner,
+QFrame#BannerFrame,
+QFrame#TopFrame,
+QWizard::page,
+QWizard>QWidget {
+    background-color: #f5f5f0 !important;
+}
+
+QWizardPage QTreeView,
+QWizardPage QListView,
+QWizardPage QTextBrowser {
+    background-color: lightgray !important;
+}
+
+QWizardPage QScrollArea>QWidget {
+    background-color: lightgray !important;
+}
+
+* {
+    outline: none;
+}

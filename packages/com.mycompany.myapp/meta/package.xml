@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+  <Name>com.mycompany.myapp</Name>
+  <DisplayName>MyApp</DisplayName>
+  <Description>Install MyApp and its dependencies.</Description>
+  <Version>1.0.0</Version>
+  <ReleaseDate>2025-07-20</ReleaseDate>
+  <Default>true</Default>
+  <Script>installscript.qs</Script>
+</Package>
